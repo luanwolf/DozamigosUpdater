@@ -2,7 +2,7 @@
   <img alt="Minecraft" src="https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=flat-square" />
   <img alt="Forge" src="https://img.shields.io/badge/Forge-47.1.47-E04E39?style=flat-square" />
   <img alt="Java" src="https://img.shields.io/badge/Java-mod-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img alt="Versão" src="https://img.shields.io/badge/versão-1.0.12-2b3140?style=flat-square" />
+  <a href="https://github.com/luanwolf/DozamigosUpdater/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/luanwolf/DozamigosUpdater?label=vers%C3%A3o&color=2b3140&style=flat-square" /></a>
 </div>
 
 # Dozamigos Updater
@@ -27,7 +27,7 @@ Depois do primeiro launch: `config/dozamigos-client.toml`
 
 ```toml
 manifestUrl = "https://raw.githubusercontent.com/luanwolf/DozamigosUpdater/main/dozamigos-manifest.json"
-githubToken = ""   # obrigatório enquanto o repo for privado (PAT com scope repo)
+githubToken = ""   # só se o manifesto estiver num repo privado (PAT com scope repo)
 checkOnTitleScreen = true
 showTitleButton = true
 ```
